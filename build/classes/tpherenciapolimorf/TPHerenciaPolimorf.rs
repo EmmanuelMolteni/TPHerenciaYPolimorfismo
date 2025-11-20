@@ -1,0 +1,13 @@
+tpherencia.Figura
+tpherencia.EmpleadoTemporal
+tpherencia.Animal
+tpherencia.Vaca
+tpherencia.Auto
+tpherencia.Circulo
+tpherencia.Perro
+tpherencia.Rectangulo
+tpherencia.Empleado
+tpherencia.HerenciaPolimorfismo
+tpherencia.Gato
+tpherencia.Vehiculo
+tpherencia.EmpleadoPlanta
